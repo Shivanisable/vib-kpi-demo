@@ -1,1 +1,1 @@
-# vib-kpi-demo
+# vibe-kpi-demo
